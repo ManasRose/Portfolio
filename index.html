@@ -1,0 +1,435 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Manas Rose — Software Engineer</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300&family=Sora:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Grain overlay -->
+    <div class="grain"></div>
+
+    <!-- NAV -->
+    <nav class="nav" id="nav">
+      <div class="nav-logo">MR<span class="dot">.</span></div>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact" class="nav-cta">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+
+    <!-- Mobile menu -->
+    <div class="mobile-menu" id="mobileMenu">
+      <ul>
+        <li><a href="#about" class="mobile-link">About</a></li>
+        <li><a href="#experience" class="mobile-link">Experience</a></li>
+        <li><a href="#projects" class="mobile-link">Projects</a></li>
+        <li><a href="#skills" class="mobile-link">Skills</a></li>
+        <li><a href="#contact" class="mobile-link">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-bg-text">DEV</div>
+      <div class="hero-content">
+        <p class="hero-eyebrow reveal">Information Technology Undergraduate</p>
+        <h1 class="hero-name reveal delay-1">Manas<br /><em>Rose</em></h1>
+        <p class="hero-tagline reveal delay-2">
+          Building high-performance backend systems &<br />crafting clean,
+          scalable architectures.
+        </p>
+        <div class="hero-actions reveal delay-3">
+          <a href="#projects" class="btn-primary">View Work</a>
+          <a href="#contact" class="btn-ghost">Get in Touch</a>
+        </div>
+        <div class="hero-stats reveal delay-4">
+          <div class="stat">
+            <span class="stat-num" data-target="1853">0</span>
+            <span class="stat-label">LeetCode Rating</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat"></span
+            ><span class="stat-suffix">Top 5%</span>
+            <span class="stat-label">Weekly Contest Ranking</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            </span
+            ><span class="stat-suffix">8.14</span>
+            <span class="stat-label">CGPA</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-scroll-hint">
+        <span>Scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">01 — About</span>
+          <h2 class="section-title">A little about<br /><em>who I am</em></h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-text reveal delay-1">
+            <p>
+              I'm an <strong>Information Technology undergraduate</strong> at
+              SGSITS, Indore, with a deep love for systems that are fast, clean,
+              and thoughtfully designed. My journey into tech started with
+              competitive programming, and quickly expanded into full-stack
+              engineering.
+            </p>
+            <p>
+              I believe great software is equal parts
+              <strong>logical precision</strong> and human empathy — code should
+              be readable, systems should be resilient, and products should feel
+              natural.
+            </p>
+            <p>
+              Beyond the screen, I've represented my college in boxing,
+              football, and karate at national and district levels. I coordinate
+              large-scale college events as part of the Alumni Student Club. I
+              find the discipline in sports translates directly into how I
+              approach engineering challenges.
+            </p>
+          </div>
+          <div class="about-card reveal delay-2">
+            <div class="about-card-inner">
+              <div class="card-row">
+                <span class="card-label">Location</span>
+                <span class="card-value">Indore, India</span>
+              </div>
+              <div class="card-row">
+                <span class="card-label">Degree</span>
+                <span class="card-value">B.Tech IT — 2027</span>
+              </div>
+              <div class="card-row">
+                <span class="card-label">JEE Advanced</span>
+                <span class="card-value">AIR 18,398</span>
+              </div>
+              <div class="card-row">
+                <span class="card-label">JEE Mains</span>
+                <span class="card-value">96.76 Percentile</span>
+              </div>
+              <div class="card-row">
+                <span class="card-label">Primary Language</span>
+                <span class="card-value">Java / Node.js</span>
+              </div>
+              <div class="card-row">
+                <span class="card-label">Focus Area</span>
+                <span class="card-value">Backend Systems</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section section-dark" id="experience">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">02 — Experience</span>
+          <h2 class="section-title">Where I've<br /><em>worked</em></h2>
+        </div>
+        <div class="timeline">
+          <div class="timeline-item reveal">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <div class="timeline-meta">
+                <span class="timeline-company">El Fass</span>
+                <span class="timeline-date">Dec 2025 – Feb 2026</span>
+              </div>
+              <h3 class="timeline-role">Web Development Intern</h3>
+              <p class="timeline-location">📍 Cairo, Egypt (Onsite)</p>
+              <ul class="timeline-list">
+                <li>
+                  Designed and developed reusable, modular UI components using
+                  <strong>React</strong>, improving frontend scalability and
+                  maintainability.
+                </li>
+                <li>
+                  Built and documented <strong>RESTful APIs</strong> using
+                  Node.js and Express.js with secure authentication and
+                  structured data handling.
+                </li>
+                <li>
+                  Implemented client-side validation and optimized rendering,
+                  reducing page load time measurably.
+                </li>
+                <li>
+                  Collaborated in an agile workflow using Git and GitHub for
+                  version control, feature branching, and code reviews.
+                </li>
+                <li>
+                  Partnered with design and product teams to resolve UI
+                  inconsistencies across devices.
+                </li>
+              </ul>
+              <div class="timeline-tags">
+                <span>React</span><span>Node.js</span><span>Express.js</span
+                ><span>REST APIs</span><span>Git</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">03 — Projects</span>
+          <h2 class="section-title">Things I've<br /><em>built</em></h2>
+        </div>
+        <div class="projects-grid">
+          <!-- Codium -->
+          <div class="project-card reveal">
+            <div class="project-number">01</div>
+            <div class="project-header">
+              <h3 class="project-title">Codium</h3>
+              <span class="project-subtitle"
+                >Distributed Version Control System</span
+              >
+            </div>
+            <p class="project-desc">
+              A Git-inspired distributed VCS built from the ground up —
+              featuring a custom CLI, JWT-secured REST APIs, and AWS S3
+              integration for versioned file storage. Managed end-to-end
+              repository lifecycle across 20+ test repositories and 100+ version
+              snapshots.
+            </p>
+            <ul class="project-highlights">
+              <li>
+                Custom CLI via Node.js + Yargs (init, add, commit, push, pull,
+                revert)
+              </li>
+              <li>JWT auth + bcrypt hashing for secure repo access</li>
+              <li>AWS S3 (SDK v3) for concurrent versioned snapshot storage</li>
+              <li>MVC architecture with modular middleware design</li>
+            </ul>
+            <div class="project-footer">
+              <div class="project-tags">
+                <span>Node.js</span><span>Express.js</span><span>AWS S3</span
+                ><span>JWT</span><span>CLI</span>
+              </div>
+              <a
+                href="https://github.com/ManasRose/Codium"
+                target="_blank"
+                class="project-link"
+              >
+                View on GitHub →
+              </a>
+            </div>
+          </div>
+
+          <!-- Voyant Stays -->
+          <div class="project-card reveal delay-1">
+            <div class="project-number">02</div>
+            <div class="project-header">
+              <h3 class="project-title">Voyant Stays</h3>
+              <span class="project-subtitle"
+                >Full-Stack Property Listing Platform</span
+              >
+            </div>
+            <p class="project-desc">
+              An Airbnb-style property listing platform with complete CRUD
+              operations, session-based auth, and geolocation search. Built
+              across 50+ simulated listings with a focus on performance and
+              clean architecture.
+            </p>
+            <ul class="project-highlights">
+              <li>
+                Session-based auth via Passport.js with role-based authorization
+              </li>
+              <li>Server-rendered views with EJS + Bootstrap responsive UI</li>
+              <li>
+                Mapbox API integration for geolocation-based property search
+              </li>
+              <li>Optimized routing logic with minimized redundant DB calls</li>
+            </ul>
+            <div class="project-footer">
+              <div class="project-tags">
+                <span>Node.js</span><span>MongoDB</span><span>Passport.js</span
+                ><span>Mapbox</span><span>EJS</span>
+              </div>
+              <a
+                href="https://github.com/ManasRose/Voyant-Stays"
+                target="_blank"
+                class="project-link"
+              >
+                View on GitHub →
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section section-dark" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">04 — Skills</span>
+          <h2 class="section-title">My technical<br /><em>toolkit</em></h2>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-group reveal">
+            <h4 class="skill-group-title">Backend</h4>
+            <div class="skill-pills">
+              <span>Node.js</span><span>Express.js</span><span>REST APIs</span
+              ><span>JWT</span><span>Passport.js</span>
+            </div>
+          </div>
+          <div class="skill-group reveal delay-1">
+            <h4 class="skill-group-title">Database</h4>
+            <div class="skill-pills">
+              <span>MongoDB</span><span>Mongoose</span><span>PostgreSQL</span>
+            </div>
+          </div>
+          <div class="skill-group reveal delay-2">
+            <h4 class="skill-group-title">Frontend</h4>
+            <div class="skill-pills">
+              <span>HTML</span><span>CSS</span><span>Bootstrap</span
+              ><span>EJS</span><span>React</span>
+            </div>
+          </div>
+          <div class="skill-group reveal delay-3">
+            <h4 class="skill-group-title">Cloud & Tools</h4>
+            <div class="skill-pills">
+              <span>AWS S3</span><span>Git</span><span>GitHub</span
+              ><span>VS Code</span>
+            </div>
+          </div>
+          <div class="skill-group reveal delay-4">
+            <h4 class="skill-group-title">Core Concepts</h4>
+            <div class="skill-pills">
+              <span>DSA</span><span>OOP</span><span>DBMS</span><span>OS</span
+              ><span>Computer Networks</span>
+            </div>
+          </div>
+          <div class="skill-group reveal">
+            <h4 class="skill-group-title">Languages</h4>
+            <div class="skill-pills">
+              <span>C</span><span>C++</span><span>Python</span><span>Java</span><span>JavaScript</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INVOLVEMENT -->
+    <section class="section" id="involvement">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">05 — Beyond Code</span>
+          <h2 class="section-title">Other things<br /><em>I do</em></h2>
+        </div>
+        <div class="involvement-grid">
+          <div class="involvement-card reveal">
+            <div class="involve-icon">🏛️</div>
+            <h4>Alumni Student Club Coordinator</h4>
+            <p>
+              Organized the 71st & 72nd Foundation Day and Virsa Vista cultural
+              events, managing operations and sponsorship outreach for 1000+
+              attendees. Secured funding through alumni and external stakeholder
+              engagement.
+            </p>
+          </div>
+          <div class="involvement-card reveal delay-1">
+            <div class="involve-icon">🥊</div>
+            <h4>Multi-Sport Athlete</h4>
+            <p>
+              Represented SGSITS in the AIU National Boxing Championship,
+              Inter-University Football tournaments, and the District-Level
+              Karate Championship.
+            </p>
+          </div>
+          <div class="involvement-card reveal delay-2">
+            <div class="involve-icon">💻</div>
+            <h4>Competitive Programmer</h4>
+            <p>
+              Active on LeetCode and GeeksforGeeks with a peak rating of
+              <strong>1853</strong>. Regularly ranks in the top 10% in weekly
+              contests. Primary language: Java.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section section-dark" id="contact">
+      <div class="container">
+        <div class="contact-wrapper reveal">
+          <span class="section-tag">06 — Contact</span>
+          <h2 class="section-title">
+            Let's build<br /><em>something great</em>
+          </h2>
+          <p class="contact-sub">
+            I'm currently open to internships and full-time SDE roles. Whether
+            you have a project in mind or just want to connect — my inbox is
+            always open.
+          </p>
+          <div class="contact-links">
+            <a href="mailto:manasrose04@gmail.com" class="contact-item">
+              <span class="contact-icon">✉</span>
+              <span>manasrose04@gmail.com</span>
+            </a>
+            <a
+              href="https://github.com/ManasRose"
+              target="_blank"
+              class="contact-item"
+            >
+              <span class="contact-icon">⌥</span>
+              <span>github.com/ManasRose</span>
+            </a>
+            <a
+              href="https://linkedin.com/in/manas-rose-3088b6320"
+              target="_blank"
+              class="contact-item"
+            >
+              <span class="contact-icon">in</span>
+              <span>linkedin.com/in/manas-rose</span>
+            </a>
+            <a href="tel:+917745954648" class="contact-item">
+              <span class="contact-icon">☏</span>
+              <span>+91 77459 54648</span>
+            </a>
+          </div>
+          <a href="mailto:manasrose04@gmail.com" class="btn-primary large"
+            >Say Hello →</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container">
+        <span>© 2026 Manas Rose</span>
+        <span>Designed & Developed with intention.</span>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
